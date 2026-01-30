@@ -1,0 +1,106 @@
+/* =========================
+   🧭 APP WRAPPER
+========================= */
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =========================
+   🎯 LEVEL SELECTION PAGE
+========================= */
+.level-container {
+  background: #020617;
+  padding: 3rem 2.5rem;
+  border-radius: 18px;
+  width: 800px;
+  max-width: 95%;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7);
+  text-align: center;
+}
+
+.level-container .title {
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  color: #f8fafc;
+}
+
+/* =========================
+   🧩 LEVEL CARDS
+========================= */
+.level-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.8rem;
+}
+
+.level-card {
+  flex: 1;
+  background: #020617;
+  border: 2px solid #1e293b;
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.level-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.level-card p {
+  font-size: 0.95rem;
+  color: #94a3b8;
+}
+
+/* =========================
+   🎨 LEVEL COLORS
+========================= */
+.level-card.beginner {
+  border-color: #22c55e;
+}
+
+.level-card.intermediate {
+  border-color: #eab308;
+}
+
+.level-card.pro {
+  border-color: #ef4444;
+}
+
+/* =========================
+   ✨ HOVER EFFECTS
+========================= */
+.level-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+
+.level-card.beginner:hover {
+  background: rgba(34, 197, 94, 0.08);
+}
+
+.level-card.intermediate:hover {
+  background: rgba(234, 179, 8, 0.08);
+}
+
+.level-card.pro:hover {
+  background: rgba(239, 68, 68, 0.08);
+}
+
+/* =========================
+   📱 RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .level-cards {
+    flex-direction: column;
+  }
+
+  .level-card {
+    padding: 1.6rem;
+  }
+}
